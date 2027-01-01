@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kelvin Support Email Automation</title>
+  <style>body{font:16px/1.5 system-ui,sans-serif;color:#172536;background:#f4f6fa;margin:0}main{max-width:900px;margin:32px auto;padding:0 20px}h1{line-height:1.2}a{color:#18549b}.cards{display:flex;gap:12px;flex-wrap:wrap}.card,details{background:white;border:1px solid #d5deea;border-radius:9px;padding:16px}.card{flex:1;min-width:130px;text-decoration:none}.card strong{display:block;font-size:28px}details{margin:10px 0}summary{cursor:pointer}small{color:#53657a}.badge{display:inline-block;padding:3px 9px;border-radius:12px;font-size:13px;background:#e7edf5}.auto_eligible{background:#dff4e7}.staff_review{background:#fff0d5}nav{margin:20px 0}.muted{color:#53657a}</style></head>
+  <body><main><h1>Kelvin Support Email Automation</h1><p class="muted">Static demo · 24 sample emails · Template mode · No emails sent</p>
+  <div class="cards"><a class="card" href="./auto_eligible.html"><strong>8</strong>Auto-eligible</a><a class="card" href="./staff_review.html"><strong>15</strong>Staff review</a><a class="card" href="./no_reply.html"><strong>1</strong>No reply</a></div><nav><a href="./index.html">All results</a> · <a href="./auto_eligible.html">Auto-eligible</a> · <a href="./staff_review.html">Staff review</a> · <a href="./no_reply.html">No reply</a></nav>
+  <h2>Auto-eligible</h2><p>Expand a result to see its reasoning and draft.</p><details><summary><span class="badge auto_eligible">Auto-eligible</span> <b>Where is my technician?</b> <small>m01</small></summary>
+      <p><b>Ticket</b> SR-40112</p>
+      <p><b>Intent</b> service_status</p><p><b>Reasons</b> No rule flags</p>
+      <p><b>Reply draft</b> Hello, your service visit is listed as scheduled for 2026-12-11, 10:00-13:00. The time is a scheduled window. Thank you for contacting Kelvin Home Appliances.</p></details><details><summary><span class="badge auto_eligible">Auto-eligible</span> <b>Status of my service request</b> <small>m05</small></summary>
+      <p><b>Ticket</b> SR-40087</p>
+      <p><b>Intent</b> service_status</p><p><b>Reasons</b> No rule flags</p>
+      <p><b>Reply draft</b> Hello, your service visit is listed as scheduled for 2026-12-12, 14:00-17:00. The time is a scheduled window. Thank you for contacting Kelvin Home Appliances.</p></details><details><summary><span class="badge auto_eligible">Auto-eligible</span> <b>When will my service happen</b> <small>m09</small></summary>
+      <p><b>Ticket</b> SR-40155</p>
+      <p><b>Intent</b> service_status</p><p><b>Reasons</b> No rule flags</p>
+      <p><b>Reply draft</b> Hello, your service visit is listed as scheduled for 2026-12-15, 10:00-13:00. The time is a scheduled window. Thank you for contacting Kelvin Home Appliances.</p></details><details><summary><span class="badge auto_eligible">Auto-eligible</span> <b>Status</b> <small>m10</small></summary>
+      <p><b>Ticket</b> SR-40102</p>
+      <p><b>Intent</b> service_status</p><p><b>Reasons</b> No rule flags</p>
+      <p><b>Reply draft</b> Hello, the ticket record shows that your service request is awaiting a part. No visit time is listed. Thank you for contacting Kelvin Home Appliances.</p></details><details><summary><span class="badge auto_eligible">Auto-eligible</span> <b>Service request status</b> <small>m12</small></summary>
+      <p><b>Ticket</b> SR-40099</p>
+      <p><b>Intent</b> service_status</p><p><b>Reasons</b> No rule flags</p>
+      <p><b>Reply draft</b> Hello, your service visit is listed as scheduled for 2026-12-12, 10:00-13:00. The time is a scheduled window. Thank you for contacting Kelvin Home Appliances.</p></details><details><summary><span class="badge auto_eligible">Auto-eligible</span> <b>Technician visit</b> <small>m17</small></summary>
+      <p><b>Ticket</b> SR-40144</p>
+      <p><b>Intent</b> service_status</p><p><b>Reasons</b> No rule flags</p>
+      <p><b>Reply draft</b> Hello, your service visit is listed as scheduled for 2026-12-12, 14:00-17:00. The time is a scheduled window. Thank you for contacting Kelvin Home Appliances.</p></details><details><summary><span class="badge auto_eligible">Auto-eligible</span> <b>Status</b> <small>m19</small></summary>
+      <p><b>Ticket</b> SR-40118</p>
+      <p><b>Intent</b> service_status</p><p><b>Reasons</b> No rule flags</p>
+      <p><b>Reply draft</b> Hello, your service visit is listed as scheduled for 2026-12-13, 10:00-13:00. The time is a scheduled window. Thank you for contacting Kelvin Home Appliances.</p></details><details><summary><span class="badge auto_eligible">Auto-eligible</span> <b>service request</b> <small>m24</small></summary>
+      <p><b>Ticket</b> SR-40133</p>
+      <p><b>Intent</b> service_status</p><p><b>Reasons</b> No rule flags</p>
+      <p><b>Reply draft</b> Hello, your service visit is listed as scheduled for 2026-12-14, 14:00-17:00. The time is a scheduled window. Thank you for contacting Kelvin Home Appliances.</p></details></main></body></html>

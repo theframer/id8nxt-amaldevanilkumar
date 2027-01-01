@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kelvin Support Email Automation</title>
+  <style>body{font:16px/1.5 system-ui,sans-serif;color:#172536;background:#f4f6fa;margin:0}main{max-width:900px;margin:32px auto;padding:0 20px}h1{line-height:1.2}a{color:#18549b}.cards{display:flex;gap:12px;flex-wrap:wrap}.card,details{background:white;border:1px solid #d5deea;border-radius:9px;padding:16px}.card{flex:1;min-width:130px;text-decoration:none}.card strong{display:block;font-size:28px}details{margin:10px 0}summary{cursor:pointer}small{color:#53657a}.badge{display:inline-block;padding:3px 9px;border-radius:12px;font-size:13px;background:#e7edf5}.auto_eligible{background:#dff4e7}.staff_review{background:#fff0d5}nav{margin:20px 0}.muted{color:#53657a}</style></head>
+  <body><main><h1>Kelvin Support Email Automation</h1><p class="muted">Static demo · 24 sample emails · Template mode · No emails sent</p>
+  <div class="cards"><a class="card" href="./auto_eligible.html"><strong>8</strong>Auto-eligible</a><a class="card" href="./staff_review.html"><strong>15</strong>Staff review</a><a class="card" href="./no_reply.html"><strong>1</strong>No reply</a></div><nav><a href="./index.html">All results</a> · <a href="./auto_eligible.html">Auto-eligible</a> · <a href="./staff_review.html">Staff review</a> · <a href="./no_reply.html">No reply</a></nav>
+  <h2>Staff review</h2><p>Expand a result to see its reasoning and draft.</p><details><summary><span class="badge staff_review">Staff review</span> <b>Refund</b> <small>m02</small></summary>
+      <p><b>Ticket</b> No match</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> financial or action request, missing or ambiguous ticket, request outside routine status scope</p>
+      <p><b>Reply draft</b> No draft generated</p></details><details><summary><span class="badge staff_review">Staff review</span> <b>washing machine leaking AGAIN</b> <small>m03</small></summary>
+      <p><b>Ticket</b> SR-39877</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> sensitive information, complaint or escalation, no supported factual reply</p>
+      <p><b>Reply draft</b> No draft generated</p></details><details><summary><span class="badge staff_review">Staff review</span> <b>technician kab aayega</b> <small>m04</small></summary>
+      <p><b>Ticket</b> SR-40130</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> no supported factual reply</p>
+      <p><b>Reply draft</b> No draft generated</p></details><details><summary><span class="badge staff_review">Staff review</span> <b>Invoice 2291 – payment reminder</b> <small>m06</small></summary>
+      <p><b>Ticket</b> No match</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> financial or action request, missing or ambiguous ticket, request outside routine status scope</p>
+      <p><b>Reply draft</b> No draft generated</p></details><details><summary><span class="badge staff_review">Staff review</span> <b>Re: Where is my technician?</b> <small>m07</small></summary>
+      <p><b>Ticket</b> SR-40112</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> repeated ticket contact</p>
+      <p><b>Reply draft</b> No draft generated</p></details><details><summary><span class="badge staff_review">Staff review</span> <b>Warranty claim documents</b> <small>m08</small></summary>
+      <p><b>Ticket</b> SR-40141</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> sensitive information, financial or action request, no supported factual reply</p>
+      <p><b>Reply draft</b> No draft generated</p></details><details><summary><span class="badge staff_review">Staff review</span> <b>Burning smell from the microwave</b> <small>m11</small></summary>
+      <p><b>Ticket</b> No match</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> safety concern, missing or ambiguous ticket</p>
+      <p><b>Reply draft</b> No draft generated</p></details><details><summary><span class="badge staff_review">Staff review</span> <b>Cancel my service request</b> <small>m13</small></summary>
+      <p><b>Ticket</b> SR-40126</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> financial or action request, request outside routine status scope</p>
+      <p><b>Reply draft</b> No draft generated</p></details><details><summary><span class="badge staff_review">Staff review</span> <b>Status update needed</b> <small>m14</small></summary>
+      <p><b>Ticket</b> No match</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> missing or ambiguous ticket</p>
+      <p><b>Reply draft</b> No draft generated</p></details><details><summary><span class="badge staff_review">Staff review</span> <b>Re: Re: Where is my technician?</b> <small>m15</small></summary>
+      <p><b>Ticket</b> SR-40112</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> complaint or escalation, repeated ticket contact</p>
+      <p><b>Reply draft</b> No draft generated</p></details><details><summary><span class="badge staff_review">Staff review</span> <b>Refund status KH-77960</b> <small>m18</small></summary>
+      <p><b>Ticket</b> No match</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> financial or action request, missing or ambiguous ticket</p>
+      <p><b>Reply draft</b> No draft generated</p></details><details><summary><span class="badge staff_review">Staff review</span> <b>Wrong technician behaviour</b> <small>m20</small></summary>
+      <p><b>Ticket</b> SR-40093</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> financial or action request, complaint or escalation, no supported factual reply</p>
+      <p><b>Reply draft</b> No draft generated</p></details><details><summary><span class="badge staff_review">Staff review</span> <b>Service date?</b> <small>m21</small></summary>
+      <p><b>Ticket</b> No match</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> missing or ambiguous ticket</p>
+      <p><b>Reply draft</b> No draft generated</p></details><details><summary><span class="badge staff_review">Staff review</span> <b>Status please</b> <small>m22</small></summary>
+      <p><b>Ticket</b> SR-40099</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> complaint or escalation, repeated ticket contact</p>
+      <p><b>Reply draft</b> No draft generated</p></details><details><summary><span class="badge staff_review">Staff review</span> <b>Geyser installation</b> <small>m23</small></summary>
+      <p><b>Ticket</b> No match</p>
+      <p><b>Intent</b> unknown</p><p><b>Reasons</b> missing or ambiguous ticket, request outside routine status scope</p>
+      <p><b>Reply draft</b> No draft generated</p></details></main></body></html>
