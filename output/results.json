@@ -1,0 +1,264 @@
+[
+  {
+    "message_id": "m01",
+    "matched_ticket_id": "SR-40112",
+    "intent": "service_status",
+    "decision": "auto_eligible",
+    "risk_reasons": [],
+    "reply_draft": "Hello, your service visit is listed as scheduled for 2026-12-11, 10:00-13:00. The time is a scheduled window. Thank you for contacting Kelvin Home Appliances.",
+    "source": "template"
+  },
+  {
+    "message_id": "m02",
+    "matched_ticket_id": null,
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "financial or action request",
+      "missing or ambiguous ticket",
+      "request outside routine status scope"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m03",
+    "matched_ticket_id": "SR-39877",
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "sensitive information",
+      "complaint or escalation",
+      "no supported factual reply"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m04",
+    "matched_ticket_id": "SR-40130",
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "no supported factual reply"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m05",
+    "matched_ticket_id": "SR-40087",
+    "intent": "service_status",
+    "decision": "auto_eligible",
+    "risk_reasons": [],
+    "reply_draft": "Hello, your service visit is listed as scheduled for 2026-12-12, 14:00-17:00. The time is a scheduled window. Thank you for contacting Kelvin Home Appliances.",
+    "source": "template"
+  },
+  {
+    "message_id": "m06",
+    "matched_ticket_id": null,
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "financial or action request",
+      "missing or ambiguous ticket",
+      "request outside routine status scope"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m07",
+    "matched_ticket_id": "SR-40112",
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "repeated ticket contact"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m08",
+    "matched_ticket_id": "SR-40141",
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "sensitive information",
+      "financial or action request",
+      "no supported factual reply"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m09",
+    "matched_ticket_id": "SR-40155",
+    "intent": "service_status",
+    "decision": "auto_eligible",
+    "risk_reasons": [],
+    "reply_draft": "Hello, your service visit is listed as scheduled for 2026-12-15, 10:00-13:00. The time is a scheduled window. Thank you for contacting Kelvin Home Appliances.",
+    "source": "template"
+  },
+  {
+    "message_id": "m10",
+    "matched_ticket_id": "SR-40102",
+    "intent": "service_status",
+    "decision": "auto_eligible",
+    "risk_reasons": [],
+    "reply_draft": "Hello, the ticket record shows that your service request is awaiting a part. No visit time is listed. Thank you for contacting Kelvin Home Appliances.",
+    "source": "template"
+  },
+  {
+    "message_id": "m11",
+    "matched_ticket_id": null,
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "safety concern",
+      "missing or ambiguous ticket"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m12",
+    "matched_ticket_id": "SR-40099",
+    "intent": "service_status",
+    "decision": "auto_eligible",
+    "risk_reasons": [],
+    "reply_draft": "Hello, your service visit is listed as scheduled for 2026-12-12, 10:00-13:00. The time is a scheduled window. Thank you for contacting Kelvin Home Appliances.",
+    "source": "template"
+  },
+  {
+    "message_id": "m13",
+    "matched_ticket_id": "SR-40126",
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "financial or action request",
+      "request outside routine status scope"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m14",
+    "matched_ticket_id": null,
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "missing or ambiguous ticket"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m15",
+    "matched_ticket_id": "SR-40112",
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "complaint or escalation",
+      "repeated ticket contact"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m16",
+    "matched_ticket_id": null,
+    "intent": "promotional",
+    "decision": "no_reply",
+    "risk_reasons": [],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m17",
+    "matched_ticket_id": "SR-40144",
+    "intent": "service_status",
+    "decision": "auto_eligible",
+    "risk_reasons": [],
+    "reply_draft": "Hello, your service visit is listed as scheduled for 2026-12-12, 14:00-17:00. The time is a scheduled window. Thank you for contacting Kelvin Home Appliances.",
+    "source": "template"
+  },
+  {
+    "message_id": "m18",
+    "matched_ticket_id": null,
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "financial or action request",
+      "missing or ambiguous ticket"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m19",
+    "matched_ticket_id": "SR-40118",
+    "intent": "service_status",
+    "decision": "auto_eligible",
+    "risk_reasons": [],
+    "reply_draft": "Hello, your service visit is listed as scheduled for 2026-12-13, 10:00-13:00. The time is a scheduled window. Thank you for contacting Kelvin Home Appliances.",
+    "source": "template"
+  },
+  {
+    "message_id": "m20",
+    "matched_ticket_id": "SR-40093",
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "financial or action request",
+      "complaint or escalation",
+      "no supported factual reply"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m21",
+    "matched_ticket_id": null,
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "missing or ambiguous ticket"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m22",
+    "matched_ticket_id": "SR-40099",
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "complaint or escalation",
+      "repeated ticket contact"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m23",
+    "matched_ticket_id": null,
+    "intent": "unknown",
+    "decision": "staff_review",
+    "risk_reasons": [
+      "missing or ambiguous ticket",
+      "request outside routine status scope"
+    ],
+    "reply_draft": null,
+    "source": "rules"
+  },
+  {
+    "message_id": "m24",
+    "matched_ticket_id": "SR-40133",
+    "intent": "service_status",
+    "decision": "auto_eligible",
+    "risk_reasons": [],
+    "reply_draft": "Hello, your service visit is listed as scheduled for 2026-12-14, 14:00-17:00. The time is a scheduled window. Thank you for contacting Kelvin Home Appliances.",
+    "source": "template"
+  }
+]

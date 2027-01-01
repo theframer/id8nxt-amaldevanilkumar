@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="680" viewBox="0 0 820 680">
+<rect width="820" height="680" fill="#f5f7fb"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#17243b">
+<text x="410" y="43" font-size="27" font-weight="bold">Kelvin Support Email Triage</text>
+<text x="410" y="69" font-size="15">Proposed proof of concept</text>
+<g stroke="#536780" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+<path d="M215 145 V187 H410 V215"/><path d="M605 145 V187 H410 V215"/>
+<path d="M410 278 V308"/><path d="M410 370 V395"/><path d="M410 457 V482"/>
+<path d="M410 544 V561 H215 V578"/><path d="M410 544 V561 H605 V578"/>
+<path d="M215 625 V642 H410 V650"/><path d="M605 625 V642 H410 V650"/>
+</g>
+<g fill="#e0edff" stroke="#4777b5" stroke-width="2"><rect x="65" y="91" width="300" height="54" rx="12"/><rect x="455" y="91" width="300" height="54" rx="12"/></g>
+<text x="215" y="123" font-size="19" font-weight="bold">Sample emails</text><text x="605" y="123" font-size="19" font-weight="bold">Service appointments</text>
+<g fill="#fff" stroke="#71839a" stroke-width="2"><rect x="230" y="215" width="360" height="63" rx="12"/><rect x="230" y="308" width="360" height="62" rx="12"/></g>
+<text x="410" y="241" font-size="19" font-weight="bold">Read and match</text><text x="410" y="263" font-size="15">Find ticket number and known facts</text>
+<text x="410" y="333" font-size="19" font-weight="bold">Check input risk</text><text x="410" y="354" font-size="15">Exclude sensitive and unsupported requests</text>
+<rect x="230" y="395" width="360" height="62" rx="12" fill="#e0edff" stroke="#4777b5" stroke-width="2"/>
+<text x="410" y="421" font-size="19" font-weight="bold">AI provider interface</text><text x="410" y="443" font-size="15">Optional model or labelled template fallback</text>
+<rect x="230" y="482" width="360" height="62" rx="12" fill="#fff" stroke="#71839a" stroke-width="2"/>
+<text x="410" y="508" font-size="19" font-weight="bold">Validate draft and facts</text><text x="410" y="530" font-size="15">Unverified drafts require staff review</text>
+<rect x="65" y="578" width="300" height="47" rx="12" fill="#ddf5e7" stroke="#278052" stroke-width="2"/>
+<rect x="455" y="578" width="300" height="47" rx="12" fill="#fff0d5" stroke="#a76c16" stroke-width="2"/>
+<text x="215" y="608" font-size="19" font-weight="bold">Auto-eligible draft</text><text x="605" y="608" font-size="19" font-weight="bold">Staff review</text>
+<rect x="230" y="650" width="360" height="28" rx="8" fill="#e0edff" stroke="#4777b5" stroke-width="2"/>
+<text x="410" y="670" font-size="17" font-weight="bold">Results for every email</text>
+</g><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#536780"/></marker></defs></svg>

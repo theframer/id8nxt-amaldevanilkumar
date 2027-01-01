@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kelvin design review</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;color:#182536;background:#f5f7fa;margin:0}main{max-width:900px;margin:32px auto;padding:0 20px}nav,section{background:white;border:1px solid #d6dee8;border-radius:10px;padding:22px;margin:16px 0}nav a{margin-right:20px;color:#18549b}h1,h2,h3{line-height:1.25}h2{border-bottom:1px solid #d6dee8;padding-bottom:10px}pre{white-space:pre-wrap;background:#edf2f8;padding:18px;border-radius:8px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #d6dee8;padding:8px;text-align:left}.tag{color:#52647a}</style></head>
+<body><main><h1>Kelvin Support Email Automation</h1><p class="tag">Design drafts for candidate review</p>
+<nav><a href="#prd">PRD</a><a href="#trd">TRD</a><a href="#erd">ERD</a></nav>
+<section id="prd"><h2>1. Product Requirements Document</h2><p class="tag">Draft for review</p>
+<h3>Problem</h3><p>Kelvin receives about 1,800 support emails weekly, handled by three staff members.</p>
+<h3>Objective</h3><p>Reduce repetitive support work while keeping responses accurate and safe.</p>
+<h3>Users</h3><ul><li>Support agents review difficult cases.</li><li>Customer operations evaluates workload and reliability.</li><li>Customers receive appropriate replies.</li></ul>
+<h3>Scope</h3><ul><li>Read all 24 supplied emails and match available service-ticket and scheduling facts.</li><li>Identify the request, prepare a reply or route for staff review.</li><li>Provide a configurable AI integration point and one result per email.</li></ul>
+<h3>Success criteria</h3><ul><li>All 24 emails have a recorded outcome.</li><li>Replies use verified facts and sensitive or uncertain cases are flagged.</li><li>Tests cover high-risk cases and the workflow runs with one command.</li></ul>
+<h3>Outside scope</h3><p>Live inbox integration, chatbot, full CRM and real email delivery.</p></section>
+<section id="trd"><h2>2. Technical Requirements Document</h2><p class="tag">Proposed design</p>
+<h3>Architecture</h3><pre>Sample emails       Service appointments
+      |                      |
+      v                      |
+ Email reader                |
+      |                      |
+      v                      v
+ Extract ticket ID ------&gt; Lookup
+                             |
+                             v
+                       Relevant facts
+                             |
+                             v
+                        AI interface
+                     Intent + draft
+                             |
+                             v
+                       Safety checks
+                        /         \
+                 Auto-eligible   Staff review
+                        \         /
+                         Results file</pre>
+<h3>Stack and tools</h3><p>Node.js 20+ with JavaScript ES modules. Use Node's built-in file APIs, fetch, syntax checker and test runner. Local JSON files hold input and results. The optional chat-completions adapter requires explicit configuration. No framework, database or paid API is needed for the default run.</p>
+<h3>Technical decisions</h3><table><tr><th>Component</th><th>Proposed approach</th></tr><tr><td>Input</td><td>Supplied JSON</td></tr><tr><td>Ticket lookup</td><td>Exact identifier matching</td></tr><tr><td>AI</td><td>Replaceable provider interface; labelled template fallback</td></tr><tr><td>Safety</td><td>Explicit rules and evidence checks</td></tr><tr><td>Output</td><td>One result per email in local files</td></tr><tr><td>Testing</td><td>Node test runner for risky cases</td></tr></table>
+<h3>Safety rules</h3><ul><li>Missing or ambiguous ticket, safety concern, sensitive data, complaint or repeated escalation: staff review.</li><li>Routine request with sufficient verified facts: potentially auto-eligible.</li><li>Unrelated promotional mail: no reply.</li></ul><h3>AI boundary</h3><p>The model suggests intent and wording. Verified ticket facts and safety rules govern the outcome. No live sending in the demo.</p></section>
+<section id="erd"><h2>3. Entity Relationship Diagram</h2><p class="tag">Logical relationships, without a required database</p>
+<pre>Email                          Service ticket
+------------------             ------------------
+message_id                     ticket_id
+received_at                    product
+subject                        status
+body                           visit_date (optional)
+      |                        visit_slot (optional)
+      +--- 0 or 1 matched ticket ---+
+
+Email
+  | 1 result per email
+  v
+Processing result
+------------------
+message_id
+matched_ticket_id (optional)
+intent
+risk_reasons
+reply_draft
+decision</pre><p>Service appointments is the workflow label for scheduling information in the supplied ticket export. There is no separate appointment system in the sample.</p></section>
+</main></body></html>

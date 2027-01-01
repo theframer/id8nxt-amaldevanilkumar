@@ -1,0 +1,5 @@
+client-inbox.json
+docs/assessment-answers.md
+.env
+.env.*
+!.env.example

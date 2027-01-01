@@ -1,0 +1,12 @@
+{
+  "name": "kelvin-support-email-automation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
+    "check": "node --check src/cli.js && node --check src/triage.js && node --check src/provider.js && node --check src/openai-compatible.js && node --test"
+  }
+}
