@@ -1,0 +1,19 @@
+name: Project checks
+on:
+  pull_request:
+    branches: [development]
+  push:
+    branches: [development, 'feature/**']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run check
+      - run: node --check src/web.js && node --check scripts/build-pages.js
+      - run: npm run pages

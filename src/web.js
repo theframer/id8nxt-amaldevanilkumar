@@ -1,5 +1,7 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { processInbox } from './triage.js';
 
 const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({
@@ -10,7 +12,7 @@ const sample = JSON.parse(await readFile(new URL('../data/sample.json', import.m
 const results = await processInbox(sample);
 const emails = new Map(sample.inbox.map(mail => [mail.id, mail]));
 
-function page(filter) {
+export function renderPage(filter) {
   const selected = Object.hasOwn(labels, filter) ? filter : 'all';
   const cards = Object.entries(labels).map(([key, label]) =>
     `<a class="card" href="/?filter=${key}"><strong>${results.filter(r => r.decision === key).length}</strong>${label}</a>`).join('');
@@ -28,12 +30,14 @@ function page(filter) {
   <h2>${selected === 'all' ? 'Email results' : labels[selected]}</h2><p>Expand a result to see its reasoning and draft.</p>${rows}</main></body></html>`;
 }
 
+if (process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url) {
 const server = createServer((req, res) => {
   const url = new URL(req.url ?? '/', 'http://127.0.0.1');
   if (req.method !== 'GET' || url.pathname !== '/') { res.writeHead(404).end('Not found'); return; }
   res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store',
     'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; frame-ancestors 'none'" });
-  res.end(page(url.searchParams.get('filter')));
+  res.end(renderPage(url.searchParams.get('filter')));
 });
 const port = Number(process.env.PORT ?? 8766);
 server.listen(port, '127.0.0.1', () => console.log(`Kelvin demo: http://127.0.0.1:${port}`));
+}

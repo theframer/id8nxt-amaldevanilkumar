@@ -13,6 +13,8 @@ node --test
 
 To show the local browser view, run `node src/web.js` and open `http://127.0.0.1:8766`. Expand any email result to inspect its decision and draft. Stop the server with Ctrl+C. The browser view uses the default template mode and never sends email.
 
+For a static demonstration, run `node scripts/build-pages.js`. Open `site/index.html` to view the generated pages. This export is a snapshot of the sample results and does not run the Node server or connect to a model.
+
 Results are written to `output/results.json`. Each input has one `auto_eligible`, `staff_review`, or `no_reply` outcome, with reasons and a draft when appropriate. The included sample is derived from the official fictional dataset with personal identifier values redacted. The original download is excluded from Git.
 
 The default sample run yields 8 auto-eligible, 15 staff-review and 1 no-reply result. These counts describe this sample only.
